@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>橙意租托管｜房屋托管·酒店运营一站式全托管服务</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        :root {
+            --main: #165DFF;
+            --dark: #1f2937;
+            --gray: #6b7280;
+            --light-bg: #f3f4f6;
+            --white: #ffffff;
+        }
+        body {
+            color: var(--dark);
+            background-color: var(--light-bg);
+            line-height: 1.7;
+        }
+        /*导航栏*/
+        nav {
+            background-color: var(--white);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            position: sticky;
+            top:0;
+            z-index: 99;
+        }
+        .nav-wrap{
+            max-width:1200px;
+            margin:0 auto;
+            padding:16px 20px;
+            display:flex;
+            justify-content: space-between;
+            align-items:center;
+        }
+        .logo{
+            font-size:22px;
+            font-weight:bold;
+            color:var(--main);
+        }
+        .nav-links a{
+            margin-left:24px;
+            color:var(--dark);
+            text-decoration:none;
+        }
+        .nav-links a:hover{
+            color:var(--main);
+        }
+        /*头部横幅*/
+        .hero{
+            background: linear-gradient(135deg,#165DFF,#4080ff);
+            color:white;
+            padding:80px 20px;
+            text-align:center;
+        }
+        .hero h1{
+            font-size:2.6rem;
+            margin-bottom:14px;
+        }
+        .hero p{
+            font-size:1.2rem;
+            opacity:0.92;
+            max-width:800px;
+            margin:0 auto;
+        }
+        .container{
+            max-width:1200px;
+            margin:0 auto;
+            padding:60px 20px;
+        }
+        .section-title{
+            text-align:center;
+            margin-bottom:40px;
+        }
+        .section-title h2{
+            font-size:2rem;
+            color:var(--dark);
+            margin-bottom:8px;
+        }
+        .section-title p{
+            color:var(--gray);
+        }
+        .card-wrap{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+            gap:24px;
+        }
+        .card{
+            background:var(--white);
+            padding:28px;
+            border-radius:12px;
+            box-shadow:0 4px 14px rgba(0,0,0,0.07);
+        }
+        .card h3{
+            color:var(--main);
+            margin-bottom:12px;
+        }
+        /*对比表格*/
+        .table-wrap{
+            overflow-x:auto;
+        }
+        table{
+            width:100%;
+            border-collapse: collapse;
+            background:white;
+            border-radius:12px;
+            overflow:hidden;
+        }
+        th,td{
+            padding:14px 16px;
+            border:1px solid #e5e7eb;
+        }
+        th{
+            background-color:var(--main);
+            color:white;
+        }
+        /*保障板块*/
+        .protect-item{
+            background:white;
+            padding:26px;
+            border-radius:12px;
+            margin-bottom:20px;
+            box-shadow:0 3px 10px rgba(0,0,0,0.06);
+        }
+        .protect-item h3{
+            color:var(--main);
+            margin-bottom:10px;
+        }
+        footer{
+            background-color:#1f2937;
+            color:#cccccc;
+            text-align:center;
+            padding:40px 20px;
+        }
+    </style>
+</head>
+<body>
+<!--导航-->
+<nav>
+    <div class="nav-wrap">
+        <div class="logo">橙意租托管</div>
+        <div class="nav-links">
+            <a href="#about">关于我们</a>
+            <a href="#mode">合作模式</a>
+            <a href="#compare">模式对比</a>
+            <a href="#advantage">我们优势</a>
+            <a href="#quality">施工品质</a>
+            <a href="#safe">合同保障</a>
+        </div>
+    </div>
+</nav>
+
+<!--首页横幅-->
+<section class="hero">
+    <h1>橙意租托管</h1>
+    <p>房屋托管 · 酒店运营 · 一站式全托管服务<br>盘活闲置房源，让毛坯房变成金屋子</p>
+</section>
+
+<div class="container">
+    <!--关于我们-->
+    <section id="about">
+        <div class="section-title">
+            <h2>关于我们</h2>
+            <p>深耕房屋托管与酒店运营的专业团队</p>
+        </div>
+        <div class="card-wrap">
+            <div class="card">
+                <h3>业务与合作模式</h3>
+                <p>专业从事房屋托管、酒店运营，前期提供专业策划装修，后期负责运营收益与保洁维护。</p>
+                <p>业主出硬装部分，我方垫资家具家电，配置小米、美的、TCL全套品牌家电家具，合作到期家具家电全套奉送业主。</p>
+            </div>
+            <div class="card">
+                <h3>团队与布局背景</h3>
+                <p>股东来自上海、郑州、宁波业内一线公司高管，长租公寓民宿行业成熟运营经验。</p>
+                <p>首城泉州，拓展福州，规划年内新开5‑10城，扩大托管服务网络。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="mode" style="margin-top:70px;">
+        <div class="section-title">
+            <h2>合作流程</h2>
+            <p>四步盘活你的闲置毛坯房源</p>
+        </div>
+        <div class="card-wrap">
+            <div class="card">
+                <h3>①综合考评</h3>
+                <p>评估位置、户型、环境、配套</p>
+            </div>
+            <div class="card">
+                <h3>②签订长约</h3>
+                <p>签订3‑10年长期托管合同</p>
+            </div>
+            <div class="card">
+                <h3>③设计改造</h3>
+                <p>规划设计+专业施工装修</p>
+            </div>
+            <div class="card">
+                <h3>④全托管运营</h3>
+                <p>出租、保洁、维护全权负责</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="compare" style="margin-top:70px;">
+        <div class="section-title">
+            <h2>业主自装 VS 橙意租托管</h2>
+        </div>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>对比维度</th>
+                    <th>业主自装</th>
+                    <th>橙意租托管</th>
+                </tr>
+                <tr>
+                    <td>工程监工</td>
+                    <td>自行监工，费时费力</td>
+                    <td>专业工程管理，监工验收</td>
+                </tr>
+                <tr>
+                    <td>预算费用</td>
+                    <td>费用不明，容易超预算</td>
+                    <td>价格透明总包，零增项</td>
+                </tr>
+                <tr>
+                    <td>材料施工</td>
+                    <td>自己采购来回奔波</td>
+                    <td>主材辅材全包，不合格重做</td>
+                </tr>
+                <tr>
+                    <td>家具家电</td>
+                    <td>自己挑选、收货安装</td>
+                    <td>品牌家电统一采购安装</td>
+                </tr>
+                <tr>
+                    <td>招租运营</td>
+                    <td>反复看房，容易被中介压价</td>
+                    <td>管家多平台运营，智能锁管控</td>
+                </tr>
+                <tr>
+                    <td>保洁空置</td>
+                    <td>到期打扫，有空房损失</td>
+                    <td>专业保洁，稳定租期</td>
+                </tr>
+                <tr>
+                    <td>售后维护</td>
+                    <td>故障自行找人维修</td>
+                    <td>租多久质保多久</td>
+                </tr>
+                <tr>
+                    <td>人力投入</td>
+                    <td>事事亲力亲为</td>
+                    <td>全权委托，坐收租金</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section id="advantage" style="margin-top:70px;">
+        <div class="section-title">
+            <h2>为什么选择橙意租托管</h2>
+        </div>
+        <div class="card-wrap">
+            <div class="card">
+                <h3>✅省时</h3>
+                <p>装修、设计、改造、运营一站式托管服务</p>
+            </div>
+            <div class="card">
+                <h3>✅省力</h3>
+                <p>民宿设计师打造高出租率户型，房屋保值</p>
+            </div>
+            <div class="card">
+                <h3>✅省心</h3>
+                <p>多平台运营，按时支付保底租金</p>
+            </div>
+            <div class="card">
+                <h3>✅便捷</h3>
+                <p>24小时一对一管家，租赁问题公司处理</p>
+            </div>
+            <div class="card">
+                <h3>✅安心</h3>
+                <p>保底租金，公司承担淡季空置风险</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="quality" style="margin-top:70px;">
+        <div class="section-title">
+            <h2>品牌建材与标准化施工</h2>
+        </div>
+        <div class="card-wrap">
+            <div class="card">
+                <h3>施工材料</h3>
+                <ul style="padding-left:20px;">
+                    <li>太阳线：规范电线线管排布</li>
+                    <li>日丰管：给水管道经久耐用</li>
+                    <li>咖乐防水：高标准防水工艺</li>
+                    <li>广东砖：高品质瓷砖</li>
+                    <li>立邦漆：环保墙面涂料</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="safe" style="margin-top:70px;">
+        <div class="section-title">
+            <h2>面向业主三重合同保障</h2>
+        </div>
+        <div class="protect-item">
+            <h3>📄业主保障</h3>
+            <p>装修合同+委托管理合同同步签署，装修结束开始计租，按月/季度支付房租。我方每套投入3万余元家具家电，合作到期全部赠送给业主。</p>
+        </div>
+        <div class="protect-item">
+            <h3>⚖️违约保障</h3>
+            <p>双方违约责任对等：公司违约，家具家电无偿赠送，额外赔付10%硬装费用；业主违约，我方可搬离家具家电或折价转让，业主赔付10%硬装费用。</p>
+        </div>
+        <div class="protect-item">
+            <h3>💰付款方式</h3>
+            <p>施工按步骤分批支付，先付款后进场；软装全部由我方垫付，每套投入三万以上。</p>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>橙意租托管 © 2026 | 房屋托管·酒店运营一站式全托管服务</p>
+    <p style="margin-top:8px;">让每一套闲置房源，都找到理想的归宿</p>
+</footer>
+</body>
+</html>
